@@ -2,6 +2,8 @@
 
 Lean 4 formalization for *Powers of a Prime in the Image of Summatory Valuation Functions* (`doc/paper.tex`). `formalization.yaml` is the machine-readable inventory; this file explains it.
 
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-11-26-000028.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000028)
+
 ## Main result
 
 Theorem `thm:equiv` of the paper, Lean theorem `equiv_repr`: for `c(n) = ∑_{k=1}^{n} 2^{v_2(k)}` and `a ≥ 0`, there is `n` with `c(n) = 2^a` if and only if `2^(a+3) = ∑_{j ∈ T} j 2^j` for a finite set `T` of positive integers (that is, `2^(a+3)` is a sum of distinct terms of the superincreasing sequence `(j 2^j)_{j ≥ 1}`). The paper does not determine the asymptotic behaviour of `A(x)` asked for by Nicolas. The Lean development proves the statements of the paper listed below, including the recursion on states, the explicit families, the counting bounds, the successful states and the analogue for an arbitrary prime.
